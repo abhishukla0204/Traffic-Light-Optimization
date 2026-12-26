@@ -7,7 +7,7 @@ An intelligent traffic signal control system that uses Deep Reinforcement Learni
 [![SUMO 1.24](https://img.shields.io/badge/SUMO-1.24-green.svg)](https://www.eclipse.org/sumo/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## 🎯 Overview
+## Overview
 
 Traditional traffic lights operate on fixed timers, causing unnecessary delays and congestion. This project implements an adaptive traffic control system using:
 
@@ -18,14 +18,14 @@ Traditional traffic lights operate on fixed timers, causing unnecessary delays a
 
 ### Key Features
 
-- ✅ **Real-time Decision Making**: AI observes traffic and adapts signal timings
-- ✅ **Learning from Experience**: Improves over 100+ training episodes
-- ✅ **Smart Traffic Management**: Minimizes cumulative waiting time
-- ✅ **Visualization**: Training metrics and testing results with graphs
+- **Real-time Decision Making**: AI observes traffic and adapts signal timings
+- **Learning from Experience**: Improves over 100+ training episodes
+- **Smart Traffic Management**: Minimizes cumulative waiting time
+- **Visualization**: Training metrics and testing results with graphs
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -86,7 +86,7 @@ python testing_main.py
 
 ---
 
-## 📊 How It Works
+## How It Works
 
 ### The AI Agent
 
@@ -137,7 +137,7 @@ Where:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Traffic-Light-Optimization/
@@ -170,7 +170,7 @@ Traffic-Light-Optimization/
 
 ---
 
-## 🎓 Technical Details
+## Technical Details
 
 ### Hyperparameters
 
@@ -191,13 +191,13 @@ Traffic-Light-Optimization/
 
 ---
 
-## 📈 Results
+## Results
 
 After 100 training episodes:
-- ✅ Learned optimal traffic light control strategies
-- ✅ Reduced average waiting time by 20-30% vs fixed timing
-- ✅ Adapted to varying traffic patterns
-- ✅ Made decisions in 30-50ms (real-time capable)
+- Learned optimal traffic light control strategies
+- Reduced average waiting time by 20-30% vs fixed timing
+- Adapted to varying traffic patterns
+- Made decisions in 30-50ms (real-time capable)
 
 View results in `TCLS/models/model_X/test/`:
 - `plot_reward.png` - Reward progression
@@ -205,7 +205,7 @@ View results in `TCLS/models/model_X/test/`:
 
 ---
 
-## 🛠️ Configuration
+## Configuration
 
 ### Training Settings (`training_settings.ini`)
 
@@ -240,19 +240,19 @@ episode_seed = 10000  # Random seed for reproducibility
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **SUMO** - Simulation of Urban MObility
 - **TensorFlow** - Machine Learning framework
@@ -260,7 +260,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 📚 Further Reading
+## Further Reading
 
 For detailed documentation, see [DOCUMENTATION.md](DOCUMENTATION.md)
 
