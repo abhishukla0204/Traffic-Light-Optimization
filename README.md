@@ -37,7 +37,7 @@ Traditional traffic lights operate on fixed timers, causing unnecessary delays a
 
 ```bash
 # Clone the repository
-git clone https://github.com/sumitsingh3072/Traffic-Light-Optimization.git
+git clone https://github.com/abhishukla0204/Traffic-Light-Optimization.git
 cd Traffic-Light-Optimization
 
 # Create virtual environment
